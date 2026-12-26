@@ -1,0 +1,2725 @@
+{
+ "direcoes": [
+  "baixo",
+  "cima",
+  "direita",
+  "esquerda"
+ ],
+ "personagens": {
+  "jogador": {
+   "folha": "gente",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "assobio": {
+     "quadros": 6,
+     "fps": 9,
+     "repete": false
+    },
+    "apontar": {
+     "quadros": 4,
+     "fps": 10,
+     "repete": false
+    },
+    "agachado": {
+     "quadros": 4,
+     "fps": 5,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "servir": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": false
+    },
+    "festa": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": false
+    }
+   }
+  },
+  "tratadora": {
+   "folha": "gente",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": false
+    },
+    "acenar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "puxar": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": false
+    }
+   }
+  },
+  "sauva": {
+   "folha": "pragas",
+   "tamanho": 16,
+   "estados": {
+    "parado": {
+     "quadros": 4,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 4,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 4,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 2,
+     "fps": 9,
+     "repete": false
+    }
+   }
+  },
+  "espantalho-oco": {
+   "folha": "pragas",
+   "tamanho": 48,
+   "estados": {
+    "fingir": {
+     "quadros": 6,
+     "fps": 2,
+     "repete": false
+    },
+    "parado": {
+     "quadros": 6,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 4,
+     "fps": 9,
+     "repete": false
+    },
+    "sumir": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    }
+   }
+  },
+  "cachorro": {
+   "folha": "bichos/cachorro",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "galo": {
+   "folha": "bichos/galo",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "cantar": {
+     "quadros": 6,
+     "fps": 8,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "jacare": {
+   "folha": "bichos/jacare",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    },
+    "agua": {
+     "quadros": 4,
+     "fps": 3,
+     "repete": true
+    }
+   }
+  },
+  "avestruz": {
+   "folha": "bichos/avestruz",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "aguia": {
+   "folha": "bichos/aguia",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "burro": {
+   "folha": "bichos/burro",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "borboleta": {
+   "folha": "bichos/borboleta",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "cabra": {
+   "folha": "bichos/cabra",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "carneiro": {
+   "folha": "bichos/carneiro",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "camelo": {
+   "folha": "bichos/camelo",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "cobra": {
+   "folha": "bichos/cobra",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "coelho": {
+   "folha": "bichos/coelho",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "cavalo": {
+   "folha": "bichos/cavalo",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "elefante": {
+   "folha": "bichos/elefante",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "gato": {
+   "folha": "bichos/gato",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "leao": {
+   "folha": "bichos/leao",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "macaco": {
+   "folha": "bichos/macaco",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "porco": {
+   "folha": "bichos/porco",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "pavao": {
+   "folha": "bichos/pavao",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "peru": {
+   "folha": "bichos/peru",
+   "tamanho": 32,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "cantar": {
+     "quadros": 6,
+     "fps": 8,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "touro": {
+   "folha": "bichos/touro",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "tigre": {
+   "folha": "bichos/tigre",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "urso": {
+   "folha": "bichos/urso",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "veado": {
+   "folha": "bichos/veado",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "vaca": {
+   "folha": "bichos/vaca",
+   "tamanho": 48,
+   "estados": {
+    "parado": {
+     "quadros": 8,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "comer": {
+     "quadros": 6,
+     "fps": 7,
+     "repete": true
+    },
+    "festa": {
+     "quadros": 8,
+     "fps": 10,
+     "repete": false
+    },
+    "atacar": {
+     "quadros": 6,
+     "fps": 11,
+     "repete": false
+    },
+    "golpe": {
+     "quadros": 3,
+     "fps": 9,
+     "repete": false
+    },
+    "tonto": {
+     "quadros": 6,
+     "fps": 6,
+     "repete": true
+    },
+    "sentado": {
+     "quadros": 4,
+     "fps": 4,
+     "repete": true
+    },
+    "dormir": {
+     "quadros": 4,
+     "fps": 2,
+     "repete": true
+    }
+   }
+  },
+  "caruncho": {
+   "folha": "pragas",
+   "tamanho": 32,
+   "estados": {
+    "fingir": {
+     "quadros": 6,
+     "fps": 2,
+     "repete": false
+    },
+    "parado": {
+     "quadros": 6,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 4,
+     "fps": 9,
+     "repete": false
+    },
+    "sumir": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    }
+   }
+  },
+  "saco-vazio": {
+   "folha": "pragas",
+   "tamanho": 32,
+   "estados": {
+    "fingir": {
+     "quadros": 6,
+     "fps": 2,
+     "repete": false
+    },
+    "parado": {
+     "quadros": 6,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 4,
+     "fps": 9,
+     "repete": false
+    },
+    "sumir": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    }
+   }
+  },
+  "siri-gatuno": {
+   "folha": "pragas-praia",
+   "tamanho": 16,
+   "estados": {
+    "parado": {
+     "quadros": 4,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 4,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 4,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 2,
+     "fps": 9,
+     "repete": false
+    }
+   }
+  },
+  "mofo-do-mar": {
+   "folha": "pragas-praia",
+   "tamanho": 32,
+   "estados": {
+    "fingir": {
+     "quadros": 6,
+     "fps": 2,
+     "repete": false
+    },
+    "parado": {
+     "quadros": 6,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 4,
+     "fps": 9,
+     "repete": false
+    },
+    "sumir": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    }
+   }
+  },
+  "rede-viva": {
+   "folha": "pragas-praia",
+   "tamanho": 48,
+   "estados": {
+    "fingir": {
+     "quadros": 6,
+     "fps": 2,
+     "repete": false
+    },
+    "parado": {
+     "quadros": 6,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 4,
+     "fps": 9,
+     "repete": false
+    },
+    "sumir": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    }
+   }
+  },
+  "canoa-perneta": {
+   "folha": "pragas-praia",
+   "tamanho": 48,
+   "estados": {
+    "fingir": {
+     "quadros": 6,
+     "fps": 2,
+     "repete": false
+    },
+    "parado": {
+     "quadros": 6,
+     "fps": 5,
+     "repete": true
+    },
+    "andar": {
+     "quadros": 6,
+     "fps": 10,
+     "repete": true
+    },
+    "atacar": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    },
+    "provocar": {
+     "quadros": 4,
+     "fps": 7,
+     "repete": true
+    },
+    "golpe": {
+     "quadros": 4,
+     "fps": 9,
+     "repete": false
+    },
+    "sumir": {
+     "quadros": 8,
+     "fps": 11,
+     "repete": false
+    }
+   }
+  }
+ },
+ "cenario": {
+  "mangueira": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 52
+  },
+  "ipe": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "ipe-rosa": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "coqueiro": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "bananeira": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "arbusto": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "hibisco": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "arbusto-baixo": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 18
+  },
+  "taioba": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "samambaia": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "mato-alto": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "mato": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "mato-seco": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "flor-rosa": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "flor-amarela": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "flor-branca": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "flor-azul": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "mandacaru": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 26
+  },
+  "xique-xique": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 26
+  },
+  "arvore-seca": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 26
+  },
+  "pedra": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "pedrinha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "barraca-vermelha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "barraca-azul": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "barraca-verde": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "barraca-amarela": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-laranja": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-tomate": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-manga": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-melancia": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-banana": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-abacaxi": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-milho": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "caixote-limao": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "bandeirinhas": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "poste": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "cerca": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "guarda-sol": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "coco": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "concha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "tufo-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "tufo-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "tufo-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "chao-petala": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "chao-seixo": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "chao-seixinho": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "chao-folha-seca": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "chao-broto": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-terra-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-grama-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-areia-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-seco-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-terra-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-grama-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-areia-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-seco-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-terra-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-grama-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-areia-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-seco-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  }
+ },
+ "feira": {
+  "coreto": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "quadro-zoo-fechado": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "quadro-zoo-aberto": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36,
+   "janela": {
+    "x": 7,
+    "y": 6,
+    "largura": 30,
+    "altura": 30
+   }
+  },
+  "banco": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "milharal": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "pe-de-milho": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 18
+  },
+  "canteiro": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "poco": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "carroca": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 52
+  },
+  "lenha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 52
+  },
+  "feno": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "cocho": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "galinheiro": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "varal": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "espantalho": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 26
+  },
+  "pedra-grande": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "caixotes": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "moita": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "moita-sacode": {
+   "quadros": 6,
+   "fps": 14,
+   "sombra": 26
+  },
+  "buraco": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mato-pisado": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mato-alto-pisado": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "taboa": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "ninfeia": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "muro": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "muro-lado": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "muro-ponta": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "casa-azul": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "casa-rosa": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "casa-amarela": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "casa-verde": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "barraca-vermelha": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "barraca-azul": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "barraca-verde": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "barraca-amarela": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  }
+ },
+ "efeitos": {
+  "impacto": {
+   "quadros": 5,
+   "fps": 18,
+   "repete": false
+  },
+  "fumaca": {
+   "quadros": 6,
+   "fps": 12,
+   "repete": false
+  },
+  "poeira": {
+   "quadros": 5,
+   "fps": 12,
+   "repete": false
+  },
+  "milho-salta": {
+   "quadros": 8,
+   "fps": 14,
+   "repete": false
+  },
+  "estrelas": {
+   "quadros": 8,
+   "fps": 10,
+   "repete": true
+  },
+  "brilho": {
+   "quadros": 6,
+   "fps": 10,
+   "repete": false
+  },
+  "grao": {
+   "quadros": 4,
+   "fps": 10,
+   "repete": true
+  },
+  "onda": {
+   "quadros": 5,
+   "fps": 12,
+   "repete": false
+  },
+  "sol": {
+   "quadros": 4,
+   "fps": 4,
+   "repete": true
+  },
+  "folhas": {
+   "quadros": 6,
+   "fps": 12,
+   "repete": false
+  },
+  "nota": {
+   "quadros": 5,
+   "fps": 8,
+   "repete": false
+  },
+  "marca-chao": {
+   "quadros": 4,
+   "fps": 10,
+   "repete": false
+  },
+  "vaga-chao": {
+   "quadros": 4,
+   "fps": 6,
+   "repete": true
+  },
+  "vaga-estouro": {
+   "quadros": 5,
+   "fps": 12,
+   "repete": false
+  },
+  "olhos-moita": {
+   "quadros": 4,
+   "fps": 3,
+   "repete": false
+  },
+  "sono": {
+   "quadros": 4,
+   "fps": 3,
+   "repete": true
+  },
+  "respingo": {
+   "quadros": 4,
+   "fps": 9,
+   "repete": false
+  }
+ },
+ "visitas": {
+  "pardal-parado": {
+   "quadros": 2,
+   "fps": 2,
+   "repete": true,
+   "lados": true
+  },
+  "pardal-ciscar": {
+   "quadros": 4,
+   "fps": 6,
+   "repete": true,
+   "lados": true
+  },
+  "pardal-voar": {
+   "quadros": 4,
+   "fps": 12,
+   "repete": true,
+   "lados": true
+  },
+  "tatu-andar": {
+   "quadros": 4,
+   "fps": 10,
+   "repete": true,
+   "lados": true
+  },
+  "tatu-espiar": {
+   "quadros": 4,
+   "fps": 4,
+   "repete": true,
+   "lados": true
+  },
+  "tatu-rolar": {
+   "quadros": 8,
+   "fps": 16,
+   "repete": true,
+   "lados": true
+  },
+  "surpresa-saco-parado": {
+   "quadros": 4,
+   "fps": 5,
+   "repete": true
+  },
+  "surpresa-saco-rasga": {
+   "quadros": 5,
+   "fps": 12,
+   "repete": false
+  },
+  "surpresa-saco-murcha": {
+   "quadros": 4,
+   "fps": 5,
+   "repete": false
+  }
+ },
+ "zoo": {
+  "vaos": {
+   "1": {
+    "x": 104,
+    "y": 60,
+    "largura": 64,
+    "altura": 66
+   },
+   "2": {
+    "x": 23,
+    "y": 48,
+    "largura": 58,
+    "altura": 44
+   },
+   "3": {
+    "x": 191,
+    "y": 48,
+    "largura": 58,
+    "altura": 44
+   },
+   "4": {
+    "x": 23,
+    "y": 95,
+    "largura": 58,
+    "altura": 44
+   },
+   "5": {
+    "x": 191,
+    "y": 95,
+    "largura": 58,
+    "altura": 44
+   }
+  },
+  "pano": {
+   "quadros": 8,
+   "fps": 10
+  }
+ },
+ "praia": {
+  "quiosque": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "rede": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 52
+  },
+  "mesa": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 52
+  },
+  "duna-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "duna-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "cajueiro": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 52
+  },
+  "canoa-azul": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "canoa-vermelha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "canoa-verde": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "remos": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "rede-de-pesca": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "castelo": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "pedra-praia-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "pedra-praia-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "poca": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "moita-praia": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "moita-praia-sacode": {
+   "quadros": 6,
+   "fps": 14,
+   "sombra": 26
+  },
+  "coqueiro-torto": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "coqueiro-novo": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "pedra-costeira-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "pedra-costeira-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "jangada": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "boia-mar": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "bromelia": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 26
+  },
+  "capim-praia": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 0
+  },
+  "folha-de-coqueiro": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "tronco-praia": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "prancha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "prancha-vermelha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "canga-vermelha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "canga-azul": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "cadeira-azul": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "cadeira-vermelha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "bola-de-praia": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "boia": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "cesto-de-peixe": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "ancora": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 18
+  },
+  "cerca-de-corda": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "balde": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "pazinha": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "estrela-do-mar": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "estrela-do-mar-amarela": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "chinelo": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "concha-caracol": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "coco-seco": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 12
+  },
+  "alga": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "buraco-areia": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "salsa-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "ondulacao-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-molhada-0": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "salsa-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "ondulacao-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-molhada-1": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "salsa-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "ondulacao-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "mancha-molhada-2": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 0
+  },
+  "guarda-sol-azul": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "guarda-sol-verde": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "guarda-sol-amarelo": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36
+  },
+  "quadro-zoo-fechado": {
+   "quadros": 4,
+   "fps": 4,
+   "sombra": 36
+  },
+  "quadro-zoo-aberto": {
+   "quadros": 1,
+   "fps": 0,
+   "sombra": 36,
+   "janela": {
+    "x": 7,
+    "y": 6,
+    "largura": 30,
+    "altura": 30
+   }
+  },
+  "mare": {
+   "quadros": 4,
+   "fps": 3,
+   "sombra": 0
+  },
+  "caranguejo-parado": {
+   "quadros": 4,
+   "fps": 4,
+   "repete": true,
+   "lados": true,
+   "sombra": 12
+  },
+  "caranguejo-andar": {
+   "quadros": 4,
+   "fps": 12,
+   "repete": true,
+   "lados": true,
+   "sombra": 12
+  },
+  "caranguejo-some": {
+   "quadros": 5,
+   "fps": 10,
+   "repete": false,
+   "lados": true,
+   "sombra": 12
+  },
+  "gaivota-parado": {
+   "quadros": 2,
+   "fps": 2,
+   "repete": true,
+   "lados": true,
+   "sombra": 12
+  },
+  "gaivota-bicar": {
+   "quadros": 4,
+   "fps": 6,
+   "repete": true,
+   "lados": true,
+   "sombra": 12
+  },
+  "gaivota-voar": {
+   "quadros": 4,
+   "fps": 9,
+   "repete": true,
+   "lados": true,
+   "sombra": 12
+  }
+ },
+ "comeco": {
+  "seta-dica": {
+   "quadros": 4,
+   "fps": 6,
+   "repete": true
+  },
+  "aro-dica": {
+   "quadros": 4,
+   "fps": 6,
+   "repete": true
+  },
+  "feno-sacode": {
+   "quadros": 4,
+   "fps": 10,
+   "repete": false
+  }
+ }
+}
